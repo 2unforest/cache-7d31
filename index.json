@@ -5,11 +5,11 @@
     "Punchline": "",
     "Description": "",
     "InternalName": "Aster",
-    "AssemblyVersion": "2.1.4.59",
+    "AssemblyVersion": "2.1.4.60",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/2unforest/cache-7d31/c6d5c548675e12d92f31201cf01282f3cd2e71e0/p.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/2unforest/cache-7d31/c6d5c548675e12d92f31201cf01282f3cd2e71e0/p.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/2unforest/cache-7d31/c6d5c548675e12d92f31201cf01282f3cd2e71e0/p.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/2unforest/cache-7d31/45632776acc337e218917fa2be51a53c11451e5e/p.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/2unforest/cache-7d31/45632776acc337e218917fa2be51a53c11451e5e/p.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/2unforest/cache-7d31/45632776acc337e218917fa2be51a53c11451e5e/p.zip"
   }
 ]
